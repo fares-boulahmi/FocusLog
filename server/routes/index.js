@@ -1,0 +1,34 @@
+import { Router } from "express";
+import * as areas from "../controllers/areas.js";
+import * as auth from "../controllers/auth.js";
+import * as counters from "../controllers/counters.js";
+import * as days from "../controllers/days.js";
+import * as sessions from "../controllers/sessions.js";
+import * as timer from "../controllers/timer.js";
+import { exportAll, totals } from "../controllers/totals.js";
+import { requireAdmin, requireAuth } from "../middleware/auth.js";
+
+const router = Router();
+router.post("/auth/google", auth.googleLogin);
+router.use(requireAuth); // everything below is private
+router.get("/auth/me", auth.me);
+router.get("/areas", areas.list);
+router.post("/areas", requireAdmin, areas.create);
+router.patch("/areas/:id", areas.update);
+router.get("/timer", timer.current);
+router.post("/timer/start", timer.start);
+router.post("/timer/stop", timer.stop);
+router.get("/today", days.today);
+router.post("/days/start", days.start);
+router.post("/days/end", days.end);
+router.post("/sessions", requireAdmin, sessions.create);
+router.patch("/sessions/:id", sessions.update);
+router.delete("/sessions/:id", sessions.remove);
+router.post("/sessions/:id/cut", sessions.cut);
+router.get("/counters", counters.list);
+router.post("/counters", requireAdmin, counters.create);
+router.patch("/counters/:id", counters.update);
+router.put("/counters/:id/value", counters.setValue);
+router.get("/totals", totals);
+router.get("/export", exportAll);
+export default router;

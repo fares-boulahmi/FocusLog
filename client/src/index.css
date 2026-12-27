@@ -1,0 +1,181 @@
+@import "tailwindcss";
+@plugin "daisyui";
+@plugin "daisyui/theme" {
+  name: "focuslog";
+  default: true;
+  color-scheme: dark;
+  --color-base-100: #111317;
+  --color-base-200: #1a1c1f;
+  --color-base-300: #282a2d;
+  --color-base-content: #e2e2e6;
+  --color-primary: #4edea3;
+  --color-primary-content: #003824;
+  --color-secondary: #d0bcff;
+  --color-secondary-content: #3c0091;
+  --color-accent: #10b981;
+  --color-accent-content: #00422b;
+  --color-neutral: #1e2023;
+  --color-neutral-content: #bbcabf;
+  --color-info: #4cd7f6;
+  --color-info-content: #003640;
+  --color-success: #4edea3;
+  --color-success-content: #003824;
+  --color-warning: #d0bcff;
+  --color-warning-content: #3c0091;
+  --color-error: #ffb4ab;
+  --color-error-content: #690005;
+  --radius-selector: 0.25rem;
+  --radius-field: 0.5rem;
+  --radius-box: 0.75rem;
+  --size-selector: 0.25rem;
+  --size-field: 0.25rem;
+  --border: 1px;
+  --depth: 0;
+  --noise: 0;
+}
+@theme {
+  --font-sans: "Inter", sans-serif;
+  --font-headline: "Plus Jakarta Sans", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+  --color-line: #3c4a42;
+}
+@utility panel {
+  @apply bg-base-200 border border-line/60 rounded-xl p-4 md:p-6 space-y-4;
+}
+@utility label-mono {
+  @apply font-mono text-xs uppercase tracking-wider text-neutral-content;
+}
+.material-symbols-outlined {
+  font-family: "Material Symbols Outlined";
+  font-size: 20px;
+  line-height: 1;
+  white-space: nowrap;
+}
+
+/* from your design */
+@theme {
+  --color-on-primary-container: #00422b;
+  --color-surface: #111317;
+  --color-on-secondary-container: #c4abff;
+  --color-outline: #86948a;
+  --color-primary-container: #10b981;
+  --color-on-tertiary-fixed: #001f26;
+  --color-surface-container: #1e2023;
+  --color-primary-fixed: #6ffbbe;
+  --color-surface-dim: #111317;
+  --color-on-tertiary: #003640;
+  --color-tertiary: #4cd7f6;
+  --color-on-error: #690005;
+  --color-on-tertiary-container: #003f4b;
+  --color-on-primary-fixed-variant: #005236;
+  --color-secondary-container: #571bc1;
+  --color-error: #ffb4ab;
+  --color-tertiary-fixed-dim: #4cd7f6;
+  --color-inverse-on-surface: #2f3034;
+  --color-inverse-surface: #e2e2e6;
+  --color-surface-container-lowest: #0c0e11;
+  --color-on-secondary-fixed: #23005c;
+  --color-surface-container-high: #282a2d;
+  --color-on-primary-fixed: #002113;
+  --color-inverse-primary: #006c49;
+  --color-primary: #4edea3;
+  --color-tertiary-container: #00b2d0;
+  --color-surface-container-highest: #333538;
+  --color-surface-tint: #4edea3;
+  --color-secondary-fixed-dim: #d0bcff;
+  --color-on-secondary-fixed-variant: #5516be;
+  --color-on-surface: #e2e2e6;
+  --color-primary-fixed-dim: #4edea3;
+  --color-surface-container-low: #1a1c1f;
+  --color-on-surface-variant: #bbcabf;
+  --color-on-error-container: #ffdad6;
+  --color-secondary: #d0bcff;
+  --color-tertiary-fixed: #acedff;
+  --color-outline-variant: #3c4a42;
+  --color-on-primary: #003824;
+  --color-background: #111317;
+  --color-surface-variant: #333538;
+  --color-surface-bright: #37393d;
+  --color-on-secondary: #3c0091;
+  --color-secondary-fixed: #e9ddff;
+  --color-on-background: #e2e2e6;
+  --color-error-container: #93000a;
+  --color-on-tertiary-fixed-variant: #004e5c;
+  --spacing-space-xl: 2rem;
+  --spacing-margin: 1rem;
+  --spacing-space-sm: 0.5rem;
+  --spacing-space-md: 1rem;
+  --spacing-space-xs: 0.25rem;
+  --spacing-gutter: 1rem;
+  --spacing-space-lg: 1.5rem;
+  --font-body-lg: "Inter", "sans-serif";
+  --font-label-lg: "Inter", "sans-serif";
+  --font-label-sm: "JetBrains Mono", "monospace";
+  --font-body-md: "Inter", "sans-serif";
+  --font-headline-md: "Plus Jakarta Sans", "sans-serif";
+  --font-body-sm: "Inter", "sans-serif";
+  --font-label-md: "JetBrains Mono", "monospace";
+  --font-headline-sm: "Plus Jakarta Sans", "sans-serif";
+  --font-headline-lg: "Plus Jakarta Sans", "sans-serif";
+  --font-headline-lg-mobile: "Plus Jakarta Sans", "sans-serif";
+  --text-body-lg: 16px;
+  --text-body-lg--line-height: 24px;
+  --text-body-lg--font-weight: 400;
+  --text-label-lg: 14px;
+  --text-label-lg--line-height: 20px;
+  --text-label-lg--font-weight: 600;
+  --text-label-sm: 10px;
+  --text-label-sm--line-height: 14px;
+  --text-label-sm--letter-spacing: 0.06em;
+  --text-label-sm--font-weight: 500;
+  --text-body-md: 14px;
+  --text-body-md--line-height: 20px;
+  --text-body-md--font-weight: 400;
+  --text-headline-md: 24px;
+  --text-headline-md--line-height: 32px;
+  --text-headline-md--letter-spacing: -0.015em;
+  --text-headline-md--font-weight: 600;
+  --text-body-sm: 12px;
+  --text-body-sm--line-height: 16px;
+  --text-body-sm--font-weight: 400;
+  --text-label-md: 12px;
+  --text-label-md--line-height: 16px;
+  --text-label-md--letter-spacing: 0.04em;
+  --text-label-md--font-weight: 500;
+  --text-headline-sm: 18px;
+  --text-headline-sm--line-height: 24px;
+  --text-headline-sm--letter-spacing: -0.01em;
+  --text-headline-sm--font-weight: 600;
+  --text-headline-lg: 36px;
+  --text-headline-lg--line-height: 44px;
+  --text-headline-lg--letter-spacing: -0.02em;
+  --text-headline-lg--font-weight: 700;
+  --text-headline-lg-mobile: 28px;
+  --text-headline-lg-mobile--line-height: 34px;
+  --text-headline-lg-mobile--letter-spacing: -0.02em;
+  --text-headline-lg-mobile--font-weight: 700;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+.striped-cut-segment {
+  background-image: repeating-linear-gradient(
+    -45deg,
+    rgba(255, 180, 171, 0.18),
+    rgba(255, 180, 171, 0.18) 6px,
+    rgba(147, 0, 10, 0.25) 6px,
+    rgba(147, 0, 10, 0.25) 12px
+  );
+}
+body {
+  min-height: max(884px, 100dvh);
+}
+
+body {
+  min-height: max(884px, 100dvh);
+}
