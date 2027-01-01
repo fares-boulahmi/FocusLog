@@ -1,6 +1,7 @@
 import { useEffect, useState } from "react";
 import api, { errMsg } from "../api/client.js";
 import { BottomNavBar, TopNavBar } from "../components/Nav.jsx";
+import TotalsCharts from "../components/TotalsCharts.jsx";
 import { duration } from "../utils/time.js";
 
 const hm = (minutes) =>
@@ -375,6 +376,7 @@ export default function Totals() {
             </div>
           </div>
         </section>
+        {data && <TotalsCharts data={data} areas={areas} />}
       </main>
 
       <BottomNavBar activeTab="totals" />
